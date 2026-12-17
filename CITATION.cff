@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the technical report below and credit Pixel Code Policy as described in the README."
+title: "EPT on RoboTwin"
+type: software
+authors:
+  - family-names: Li
+    given-names: Anni
+repository-code: "https://github.com/lianni0125-hub/ept-robotwin"
+preferred-citation:
+  type: report
+  title: "How Much Intelligence Fits in a Kilobyte? Embodied Post-Training on RoboTwin"
+  authors:
+    - family-names: Li
+      given-names: Anni
+  year: 2026
+  version: "2.0"
+  date-released: "2026-12-17"
+  publisher:
+    name: Zenodo
+  doi: "10.5281/zenodo.25341008"

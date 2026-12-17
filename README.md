@@ -4,6 +4,8 @@
 
 **Embodied Post-Training on RoboTwin**
 
+[![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25340707.svg)](https://doi.org/10.5281/zenodo.25340707)
+
 ## 🏆 A Kilobyte-Scale Agent Matches the Top Clean Score
 
 ### 💯 RoboTwin Place Empty Cup · Local clean evaluation · 100/100
@@ -102,7 +104,7 @@ Use a fresh Python 3.12 environment. The offline checks run on CPU. This reposit
 
 Please credit both the EPT study and the PCP work that made it possible.
 
-- Anni Li (2026). [How Much Intelligence Fits in a Kilobyte? Embodied Post-Training on RoboTwin](docs/report.pdf). Technical report.
+- Anni Li (2026). [How Much Intelligence Fits in a Kilobyte? Embodied Post-Training on RoboTwin](https://doi.org/10.5281/zenodo.25341008). Technical report v2.0, Zenodo. [PDF](docs/report.pdf) · [BibTeX](CITATION.bib)
 - Hanxiao Jiang, Chenhao Hong, Qinxi Yu, Yuwen Gong, Shenlong Wang and Yunzhu Li (2026). [Pixel Code Policy](https://arxiv.org/abs/2611.40331). [Original cup controller](https://github.com/Jianghanxiao/PixelCodePolicy/tree/40cc4d5e27d2d4557546d7d0b4d50d5721dd3703/robotwin/place_empty_cup/policy).
 - Tianxing Chen et al. [RoboTwin 2.0](https://arxiv.org/abs/2506.18088). [Simulator and benchmark](https://github.com/RoboTwin-Platform/RoboTwin).
 
