@@ -1,0 +1,6 @@
+* text=auto eol=lf
+upstream/** -text
+*.npy binary
+*.npz binary
+*.gif binary
+*.pdf binary
