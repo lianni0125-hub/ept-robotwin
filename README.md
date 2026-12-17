@@ -2,7 +2,7 @@
 
 # 🤖 Code Can Learn.
 
-**Embodied Post-Training on RoboTwin**
+**Embodied Post-Training on RoboTwin** · [🧭 EPT framework & preprint](https://github.com/lianni0125-hub/embodied-post-training)
 
 [![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25340707.svg)](https://doi.org/10.5281/zenodo.25340707)
 
