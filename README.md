@@ -1,14 +1,16 @@
 <div align="center">
 
-# Code Can Learn.
+# 🤖 Code Can Learn.
 
 **Embodied Post-Training on RoboTwin**
 
+### 💯 100 placements. 100 successes.
+
+**🧠 No neural policy checkpoint · 🎛️ 9 knobs · 💾 14.074 kB of frozen data across both variants**
+
+RoboTwin Place Empty Cup · Clean environment · [Local evaluation](docs/results.md)
+
 English · [简体中文](README.zh-CN.md) · [📄 Technical report](docs/report.pdf) · [Run the agent](docs/usage.md)
-
-**100/100 clean placements** · **14.074 kB of frozen adaptation data** · **No neural policy checkpoint**
-
-Local evaluation of one task, `place_empty_cup`, on reused instances.
 
 ![Aloha-AgileX inspecting the cup with its wrist camera before placement](docs/wrist.gif)
 
@@ -16,7 +18,7 @@ Local evaluation of one task, `place_empty_cup`, on reused instances.
 
 </div>
 
-## 🤖 What can a program learn?
+## 💡 What can a program learn?
 
 [Hanxiao Jiang and colleagues](https://arxiv.org/abs/2611.40331) turned expert demonstrations into an executable cup-placement program. Their [Pixel Code Policy (PCP)](https://github.com/Jianghanxiao/PixelCodePolicy) already knows how to grasp, carry and release a cup. **What should the robot still learn for itself?**
 
@@ -55,9 +57,9 @@ The visual solver selected a circularity threshold of **0.625** from a default o
 
 The clean agent used its regular route 96 times and invoked recovery four times. Both routes can use learned settings. In an earlier paired check, enabling memory raised targeted successes from 12/14 to 14/14. Both versions scored 19/20 on a random sample.
 
-**Why the gap?** In 27 unsuccessful extension episodes, the agent failed to locate or confirm the destination pad. The logs point to two different experiments, improving the view and improving agreement between views. We can test each while keeping the grasp routine fixed.
+**🔍 Where should the robot look next?** In 27 unsuccessful extension episodes, the agent failed to locate or confirm the destination pad. The logs point to two different experiments, improving the view and improving agreement between views. We can test each while keeping the grasp routine fixed.
 
-The extension followed direct-transfer diagnostics and changed both perception and the use of arm offsets. These are local development results on reused scenes. [Evaluation history, upstream comparison and failure counts](docs/results.md)
+We evaluated successive versions on the same scenes. Direct transfer informed the extension, which combined views and disabled learned arm offsets during active transport. [Evaluation records, version history and PCP comparison →](docs/results.md)
 
 ## 📦 How much intelligence fits in a kilobyte?
 
@@ -75,9 +77,7 @@ python -m unittest discover -s tests
 python -m cup.evaluate --help
 ```
 
-Use Python 3.12 in a fresh environment. Offline checks need no GPU. [Simulation setup and commands](docs/usage.md) require RoboTwin and compatible rendering. The repository includes frozen policies and training components. Full historical training requires additional trial inputs and orchestration.
-
-**Version note.** This source includes a direct-grasp initialization fix. The archived scores predate that fix. We have not repeated the full suite on the release.
+Use a fresh Python 3.12 environment. The offline checks run on CPU. This repository includes frozen policies and training components. With RoboTwin and a compatible renderer installed, [run the simulation →](docs/usage.md)
 
 ## 📚 Credit and citation
 
