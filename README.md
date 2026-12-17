@@ -14,6 +14,8 @@ English · [简体中文](README.zh-CN.md) · [📄 Technical report](docs/repor
 
 </div>
 
+<div align="center">
+
 | Method | Clean success | Source |
 |:---|---:|:---|
 | **EPT × Pixel Code Policy** | **100%** | Local evaluation |
@@ -22,6 +24,8 @@ English · [简体中文](README.zh-CN.md) · [📄 Technical report](docs/repor
 | π0.5 | 96% | Leaderboard |
 | Xiaomi Robotics-0 | 92% | Leaderboard |
 | π0 · Single | 37% | Leaderboard |
+
+</div>
 
 Our local score matches the highest published clean score for this task and exceeds several VLA and WAM scores on the [RoboTwin leaderboard](https://robotwin-platform.github.io/leaderboard). We reused evaluation scenes during development. This comparison is descriptive, with no matched blind trial or official EPT ranking. [Protocol and versions →](docs/results.md)
 

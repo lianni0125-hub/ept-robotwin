@@ -14,6 +14,8 @@
 
 </div>
 
+<div align="center">
+
 | 方法 | 正常环境成功率 | 数据来源 |
 |:---|---:|:---|
 | **EPT × Pixel Code Policy** | **100%** | 本地评测 |
@@ -22,6 +24,8 @@
 | π0.5 | 96% | 公开榜单 |
 | Xiaomi Robotics-0 | 92% | 公开榜单 |
 | π0 · Single | 37% | 公开榜单 |
+
+</div>
 
 在放空杯这一项，我们的本地成绩与[官方榜单](https://robotwin-platform.github.io/leaderboard)最高公开分数持平，数值高于部分 VLA 和 WAM 模型。开发中复用了评测场景，表中仅对照公开数值，未进行同协议盲测或官方排名。[评测条件与版本 →](docs/results.md)
 
