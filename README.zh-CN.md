@@ -1,16 +1,31 @@
 <div align="center">
 
-# 🤖 Code Can Learn.
+# 🤖 代码也能学习。
 
 **Embodied Post-Training on RoboTwin**
 
-### 💯 100 次放杯，100 次成功。
+## 🏆 KB 级具身智能体，追平榜单单项最高分！
 
-**🧠 无需神经网络策略权重　·　🎛️ 9 个旋钮　·　💾 两版冻结数据合计 14.074 kB**
+### 💯 RoboTwin 放空杯 · 正常环境 · 本地评测 100/100
 
-RoboTwin 放空杯 · 正常环境 · [本地评测记录](docs/results.md)
+**💾 策略包 609.9 kB · 🎛️ 9 个旋钮 · 无需神经网络策略权重**
 
 [English](README.md) · 简体中文 · [📄 技术报告](docs/report.pdf) · [运行说明](docs/usage.md)
+
+</div>
+
+| 方法 | 正常环境成功率 | 数据来源 |
+|:---|---:|:---|
+| **EPT × Pixel Code Policy** | **100%** | 本地评测 |
+| GO-3 Nano Preview | 100% | 公开榜单 |
+| PICA-WAM | 98% | 公开榜单 |
+| π0.5 | 96% | 公开榜单 |
+| Xiaomi Robotics-0 | 92% | 公开榜单 |
+| π0 · Single | 37% | 公开榜单 |
+
+在放空杯这一项，我们的本地成绩与[官方榜单](https://robotwin-platform.github.io/leaderboard)最高公开分数持平，数值高于部分 VLA 和 WAM 模型。开发中复用了评测场景，表中仅对照公开数值，未进行同协议盲测或官方排名。[评测条件与版本 →](docs/results.md)
+
+<div align="center">
 
 ![机械臂利用腕部相机再次观察，随后抓起并放置杯子](docs/wrist.gif)
 

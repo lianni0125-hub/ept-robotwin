@@ -4,13 +4,28 @@
 
 **Embodied Post-Training on RoboTwin**
 
-### 💯 100 placements. 100 successes.
+## 🏆 A Kilobyte-Scale Agent Matches the Top Clean Score
 
-**🧠 No neural policy checkpoint · 🎛️ 9 knobs · 💾 14.074 kB of frozen data across both variants**
+### 💯 RoboTwin Place Empty Cup · Local clean evaluation · 100/100
 
-RoboTwin Place Empty Cup · Clean environment · [Local evaluation](docs/results.md)
+**💾 609.9 kB policy package · 🎛️ 9 knobs · No neural policy checkpoint**
 
 English · [简体中文](README.zh-CN.md) · [📄 Technical report](docs/report.pdf) · [Run the agent](docs/usage.md)
+
+</div>
+
+| Method | Clean success | Source |
+|:---|---:|:---|
+| **EPT × Pixel Code Policy** | **100%** | Local evaluation |
+| GO-3 Nano Preview | 100% | Leaderboard |
+| PICA-WAM | 98% | Leaderboard |
+| π0.5 | 96% | Leaderboard |
+| Xiaomi Robotics-0 | 92% | Leaderboard |
+| π0 · Single | 37% | Leaderboard |
+
+Our local score matches the highest published clean score for this task and exceeds several VLA and WAM scores on the [RoboTwin leaderboard](https://robotwin-platform.github.io/leaderboard). We reused evaluation scenes during development. This comparison is descriptive, with no matched blind trial or official EPT ranking. [Protocol and versions →](docs/results.md)
+
+<div align="center">
 
 ![Aloha-AgileX inspecting the cup with its wrist camera before placement](docs/wrist.gif)
 
